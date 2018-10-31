@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "011da6ad_6e90132b",
+        "filename": ".clang-format",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2018-10-31T21:06:25Z",
+      "side": 1,
+      "message": "You probably don\u0027t need this file anymore. I dropped it in because, in the in-tree version, Chromium\u0027s presubmits want to reformat it. But now it shouldn\u0027t care.",
+      "revId": "7b68f997aac2154770540388d0044c02868d2873",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69fff611_ee2089cf",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2018-10-31T21:06:25Z",
+      "side": 1,
+      "message": "Nit: I\u0027m guessing you didn\u0027t do the latter and no longer needs happen (since Chromium PRESUBMITs won\u0027t dig into DEPS repos, I think) and the former is no longer called deterministic.diff.",
+      "revId": "7b68f997aac2154770540388d0044c02868d2873",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
