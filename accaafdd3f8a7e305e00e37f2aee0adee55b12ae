@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0c4ce516_0cf428f4",
+        "filename": "config/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2018-11-01T00:01:21Z",
+      "side": 1,
+      "message": "Neat. I messed with include paths when I did it, but this a bit less nested directories.",
+      "revId": "accaafdd3f8a7e305e00e37f2aee0adee55b12ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "582dff02_d973562e",
+        "filename": "config/config.h",
+        "patchSetId": 2
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2018-11-01T00:01:21Z",
+      "side": 1,
+      "message": "FWIW, I found the provided MSVC config to work fine. IIRC it\u0027s a bit pessimistic but it should work?\n\nUsing it would probably also be less work to update NASM as they add stuff to their config headers. (One less OS to regenerate config.h on.)",
+      "revId": "accaafdd3f8a7e305e00e37f2aee0adee55b12ae",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
