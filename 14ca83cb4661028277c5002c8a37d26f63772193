@@ -22,6 +22,30 @@
       "revId": "14ca83cb4661028277c5002c8a37d26f63772193",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "217b29ed_8c081209",
+        "filename": "codereview.settings",
+        "patchSetId": 1
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-11-01T17:46:49Z",
+      "side": 1,
+      "message": "Derp, apparently I didn\u0027t save my changes before uploading. Fixed.",
+      "parentUuid": "3a91c192_75ef5a10",
+      "range": {
+        "startLine": 3,
+        "startChar": 9,
+        "endLine": 3,
+        "endChar": 15
+      },
+      "revId": "14ca83cb4661028277c5002c8a37d26f63772193",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
