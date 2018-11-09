@@ -22,6 +22,30 @@
       "revId": "5bbf914701264e74d9e1cc165072e6e84216e7a4",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69f409d2_f0f4d8ae",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 1286313
+      },
+      "writtenOn": "2018-11-09T12:52:37Z",
+      "side": 1,
+      "message": "Yes you\u0027re right, I was wondering about that:\nin all other BUILD.gn, such /wd flags seems to be conditioned by \u0027if (is_win)\u0027 alone.\nI guess than clang accepts both flags on windows (used as cl.exe substitute).",
+      "parentUuid": "e49aecf2_e9e4d6f9",
+      "range": {
+        "startLine": 65,
+        "startChar": 6,
+        "endLine": 65,
+        "endChar": 12
+      },
+      "revId": "5bbf914701264e74d9e1cc165072e6e84216e7a4",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
