@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9202dae3_7dbbddd5",
+        "filename": "README.patches",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2018-11-19T22:21:12Z",
+      "side": 1,
+      "message": "Why does this commit get outputted twice?",
+      "range": {
+        "startLine": 20,
+        "startChar": 15,
+        "endLine": 20,
+        "endChar": 56
+      },
+      "revId": "ad75057b6b3ab9ba535585c66b9d971d87ffad1b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
