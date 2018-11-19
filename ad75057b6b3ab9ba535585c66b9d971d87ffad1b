@@ -46,6 +46,30 @@
       "revId": "ad75057b6b3ab9ba535585c66b9d971d87ffad1b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a02550c7_6bfb2c33",
+        "filename": "README.patches",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2018-11-19T22:56:48Z",
+      "side": 1,
+      "message": "Ah issue is the blame step doesn\u0027t use -l so it prints short hashes instead of long hashes, same bug exists in ffmpeg version, will upstream that and clone over here.",
+      "parentUuid": "446351fa_c3a88aed",
+      "range": {
+        "startLine": 20,
+        "startChar": 15,
+        "endLine": 20,
+        "endChar": 56
+      },
+      "revId": "ad75057b6b3ab9ba535585c66b9d971d87ffad1b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
