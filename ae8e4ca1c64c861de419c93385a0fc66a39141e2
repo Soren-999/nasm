@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17a15347_d8870ca3",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2019-02-19T18:54:02Z",
+      "side": 1,
+      "message": "(Not necessary to sort out for this CL.)\n\nWe can probably prune a lot of these with this change.\n\nOut of curiosity, which warnings in NASM were you all tripping? There\u0027s probably something to be said for sending fixes to upstream.",
+      "revId": "ae8e4ca1c64c861de419c93385a0fc66a39141e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
