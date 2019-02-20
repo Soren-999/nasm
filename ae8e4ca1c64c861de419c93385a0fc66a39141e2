@@ -16,6 +16,24 @@
       "revId": "ae8e4ca1c64c861de419c93385a0fc66a39141e2",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2106eed0_314ddb36",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2019-02-20T07:52:42Z",
+      "side": 1,
+      "message": "During nasm build in our repository, I saw lot of warning suppressed by _CRT_NONSTDC_NO_WARNINGS and _CRT_SECURE_NO_WARNINGS.\nI\u0027m not sure why the warning is not happened when building nasm under chromium, but want to have the config here.",
+      "parentUuid": "17a15347_d8870ca3",
+      "revId": "ae8e4ca1c64c861de419c93385a0fc66a39141e2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
