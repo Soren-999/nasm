@@ -34,6 +34,24 @@
       "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "58aaf872_45fe2191",
+        "filename": "include/ilog2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2019-08-06T23:24:41Z",
+      "side": 1,
+      "message": "I see. FWIW, BoringSSL happily makes empty object files and no one\u0027s complained about the linker warning. :-)\n\nOut of curiosity, what\u0027s the reasoning for preferring this over static inline? static inline seems much less of a headache and has some precedent in the project:\nhttps://cs.chromium.org/chromium/src/third_party/nasm/include/nasm.h?rcl\u003df564874f49556d930882645a348fcd6ddc6847b0\u0026l\u003d412",
+      "parentUuid": "2de3fd37_2f4dab49",
+      "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
