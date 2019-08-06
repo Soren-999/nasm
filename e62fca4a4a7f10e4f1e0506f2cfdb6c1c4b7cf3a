@@ -52,6 +52,24 @@
       "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "6277eeb8_1d3edc0d",
+        "filename": "include/ilog2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003006
+      },
+      "writtenOn": "2019-08-06T23:28:30Z",
+      "side": 1,
+      "message": "The only reasoning was that the maintainer seems to have added this extern inline usage back in 2017/8 and they might be attached to it. This was sort of the \"minimal\" change, but I agree static inline might be better. Maybe I should make two patches.",
+      "parentUuid": "58aaf872_45fe2191",
+      "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
