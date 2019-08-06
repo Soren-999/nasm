@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5f1fb053_6d69b3ea",
+        "filename": "include/ilog2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2019-08-06T22:37:21Z",
+      "side": 1,
+      "message": "Should this also be in the ifndef? We probably don\u0027t want to emit lines 48-54 below.",
+      "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
