@@ -16,6 +16,24 @@
       "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2de3fd37_2f4dab49",
+        "filename": "include/ilog2.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003006
+      },
+      "writtenOn": "2019-08-06T23:19:01Z",
+      "side": 1,
+      "message": "The prototypes are declared with `extern` which has the effect of forcing the inline function bodies to be emitted. In other words, with MSVC, \u0027extern inline\u0027 has the exact opposite effect as it does with GCC: it forces an out of line definition to be emitted. If I remove the prototypes, then the object file doesn\u0027t define any symbols, which can also sometimes become a linker warning.\n\nI didn\u0027t end up describing all this in the commit message or a comment, although perhaps I should. I felt it was too complicated, so I cut it. I can\u0027t even find documentation to explain the behavior of extern+inline with MSVC.",
+      "parentUuid": "5f1fb053_6d69b3ea",
+      "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
