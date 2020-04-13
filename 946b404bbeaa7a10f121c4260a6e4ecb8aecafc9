@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f1713025_b8616aa2",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1001934
+      },
+      "writtenOn": "2020-04-13T22:02:49Z",
+      "side": 1,
+      "message": "Looks like we need to always delete this config, not just in debug builds.",
+      "revId": "946b404bbeaa7a10f121c4260a6e4ecb8aecafc9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
