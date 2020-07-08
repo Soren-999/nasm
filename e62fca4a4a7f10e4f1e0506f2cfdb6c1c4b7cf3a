@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "ba963160_0550a548",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-07-08T19:38:32Z",
+      "side": 1,
+      "message": "Reid, did you ever end up upstreaming this? It\u0027s still showing up in our path diffs.",
+      "revId": "e62fca4a4a7f10e4f1e0506f2cfdb6c1c4b7cf3a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5f1fb053_6d69b3ea",
         "filename": "include/ilog2.h",
         "patchSetId": 1
