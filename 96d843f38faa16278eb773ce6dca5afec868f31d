@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e1d3bb49_c9e50c69",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2020-07-14T19:58:13Z",
+      "side": 1,
+      "message": "Hrm, where does it get included? I don\u0027t see anything here:\nhttps://source.chromium.org/chromium/chromium/src/+/master:third_party/nasm/include/ilog2.h;l\u003d35?q\u003dilog2\u0026ss\u003dchromium\n\nilog2.c does include ilog2.h, but I suspect the problem is all the little silliness between C99-style inline vs. C++-style inline:\nhttps://bugs.chromium.org/p/chromium/issues/detail?id\u003d989745\n\nLooks like last time we fixed it by excluding the file on adding a HAVE_MSVC_INLINE block. Did the latter not get applied everywhere?\nhttps://chromium-review.googlesource.com/c/chromium/deps/nasm/+/1739613\nhttps://chromium.googlesource.com/chromium/deps/nasm/+/da0dcccc44f11809d1241fcd52b4c0e25146d2a2%5E%21/\n\nThe risk with excluding the file across the board is that, if NASM is using C99-style inline on non-Windows targets, ilog2.c is needed but whether it fails depends on compiler optimizations...\n\nThe difference is around what to do with out-of-line copies of an inlined function. If the compiler inlines the function, that\u0027s the end of that. But if it choose not to or can\u0027t (function pointer), it needs an out-of-line copy. C++ says every compilation unit that needs an out-of-line copy emits it, and it asks the linker to dedup. C99 says the out-of-line copies are explicitly emitted via a single file and it\u0027s the programmer\u0027s responsibility to make sure it happens exactly once (ilog2.c). If you emit it zero times instead of once, it\u0027ll probably work but break when the compiler decides it needs the out-of-line version.\n\nIf this is what\u0027s going on and the build files are out of sync, maybe we should just patch ilog2.c to wrap the whole file in !HAVE_MSVC_INLINE. (But really this whole thing is needlessly complicated and probably we should send a patch upstream to just use \u0027static inline\u0027 everywhere...)",
+      "revId": "96d843f38faa16278eb773ce6dca5afec868f31d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
+    }
+  ]
+}
