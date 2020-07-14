@@ -16,6 +16,24 @@
       "revId": "96d843f38faa16278eb773ce6dca5afec868f31d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a73991a0_bb895fbd",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-07-14T20:13:18Z",
+      "side": 1,
+      "message": "Ah I forgot about that change, we\u0027re still carrying that rnk@\u0027s patch, but we reverted the one from the BUILD.gn file. I\u0027m not sure why that\u0027s not working here.",
+      "parentUuid": "e1d3bb49_c9e50c69",
+      "revId": "96d843f38faa16278eb773ce6dca5afec868f31d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": true
     }
   ]
 }
