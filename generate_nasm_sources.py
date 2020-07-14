@@ -63,6 +63,7 @@ def main():
 """
     # Results in duplicated symbols in nasm.c
     file_lists['LIBOBJ'].remove('nasmlib/errfile.c')
+    file_lists['LIBOBJ'].remove('nasmlib/ilog2.c')
 
     PrintFileList(out, "ndisasm_sources", file_lists['NDISASM'])
     PrintFileList(out, "nasmlib_sources", file_lists['LIBOBJ'])

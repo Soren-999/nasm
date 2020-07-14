@@ -4,8 +4,10 @@
 
 #if __APPLE__
 #include "config-mac.h"
-#elif _WIN32
+#elif _WIN32 && defined(__clang__)
 #include "config-win.h"
+#elif _WIN32
+#include "msvc.h"
 #else
 #include "config-linux.h"
 #endif
