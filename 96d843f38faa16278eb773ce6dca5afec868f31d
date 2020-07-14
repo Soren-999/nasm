@@ -34,6 +34,24 @@
       "revId": "96d843f38faa16278eb773ce6dca5afec868f31d",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65583b80_a65159bb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2020-07-14T23:26:18Z",
+      "side": 1,
+      "message": "Ah, this was because HAVE_STDC_INLINE\u003d1 takes precedent over the workaround. I\u0027ve switched back to msvc.h since it seems to be working again with the added inclusion of \"unconfig.h\"",
+      "parentUuid": "a73991a0_bb895fbd",
+      "revId": "96d843f38faa16278eb773ce6dca5afec868f31d",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
     }
   ]
 }
