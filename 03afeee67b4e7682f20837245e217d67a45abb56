@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "917e4114_27588dac",
+        "filename": "config/config.h",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2020-07-15T16:26:49Z",
+      "side": 1,
+      "message": "This is so weird, but I guess it matches upstream. :-)\nhttps://github.com/netwide-assembler/nasm/blob/0d17f8a7e63f51e23a09def416d376e4060d864b/include/compiler.h#L68",
+      "revId": "03afeee67b4e7682f20837245e217d67a45abb56",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba",
+      "unresolved": false
+    }
+  ]
+}
