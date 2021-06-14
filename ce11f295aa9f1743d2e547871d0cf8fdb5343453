@@ -34,6 +34,24 @@
       "parentUuid": "db82ffec_edef1959",
       "revId": "ce11f295aa9f1743d2e547871d0cf8fdb5343453",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8fcef1b2_4b49b315",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2021-06-14T21:07:49Z",
+      "side": 1,
+      "message": "nasm just uses github, so if you can send this as a PR that\u0027d be simplest:\nhttps://github.com/netwide-assembler/nasm",
+      "parentUuid": "6fe722c7_f90ae830",
+      "revId": "ce11f295aa9f1743d2e547871d0cf8fdb5343453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
