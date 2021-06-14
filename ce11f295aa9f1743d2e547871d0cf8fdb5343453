@@ -16,6 +16,24 @@
       "message": "I think we\u0027d prefer to disable the warning in the build.gn file and then send the patch upstream.",
       "revId": "ce11f295aa9f1743d2e547871d0cf8fdb5343453",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fe722c7_f90ae830",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1340678
+      },
+      "writtenOn": "2021-06-14T20:48:51Z",
+      "side": 1,
+      "message": "Ack.  I can easily supply the BUILD.gn change, which will unblock Pdfium.  Are you okay with getting a patch made upstream?",
+      "parentUuid": "db82ffec_edef1959",
+      "revId": "ce11f295aa9f1743d2e547871d0cf8fdb5343453",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
