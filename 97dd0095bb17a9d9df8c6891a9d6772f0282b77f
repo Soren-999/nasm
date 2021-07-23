@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5feb2975_1688d184",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386926
+      },
+      "writtenOn": "2021-07-23T13:32:06Z",
+      "side": 1,
+      "message": "Hello, I made some changes to nasm for better compatibility with Apple toolchain.\nI posted this patch on the upstream mailing list [1], but haven\u0027t gotten a reply yet, so I made this CL.\nPlease take a look. Thank you.\n\n[1] https://lists.nasm.us/archives/nasm-devel/2021-July/000035.html",
+      "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
