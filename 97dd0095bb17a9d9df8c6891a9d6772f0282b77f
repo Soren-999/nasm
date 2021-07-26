@@ -33,6 +33,40 @@
       "message": "Thanks for sending this patch upstream, +thakis for correctness review (or to route to another mac linker expert) since this hasn\u0027t landed upstream yet.",
       "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f101ea0_bc302770",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2021-07-26T19:15:04Z",
+      "side": 1,
+      "message": "looks generally right to me",
+      "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f7cd159_d5cf456f",
+        "filename": "output/outmacho.c",
+        "patchSetId": 6
+      },
+      "lineNbr": 2408,
+      "author": {
+        "id": 1001629
+      },
+      "writtenOn": "2021-07-26T19:15:04Z",
+      "side": 1,
+      "message": "nit: indent up here looks off form rest of file",
+      "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
