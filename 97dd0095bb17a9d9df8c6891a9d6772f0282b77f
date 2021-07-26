@@ -16,6 +16,23 @@
       "message": "Hello, I made some changes to nasm for better compatibility with Apple toolchain.\nI posted this patch on the upstream mailing list [1], but haven\u0027t gotten a reply yet, so I made this CL.\nPlease take a look. Thank you.\n\n[1] https://lists.nasm.us/archives/nasm-devel/2021-July/000035.html",
       "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f475577_de2edeb9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2021-07-26T17:23:51Z",
+      "side": 1,
+      "message": "Thanks for sending this patch upstream, +thakis for correctness review (or to route to another mac linker expert) since this hasn\u0027t landed upstream yet.",
+      "revId": "97dd0095bb17a9d9df8c6891a9d6772f0282b77f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
