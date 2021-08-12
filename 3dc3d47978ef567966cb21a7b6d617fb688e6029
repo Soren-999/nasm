@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "784fa82c_82b633eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386926
+      },
+      "writtenOn": "2021-08-12T10:19:50Z",
+      "side": 1,
+      "message": "Is there anything that I need to do for this CL to be merged? Thanks.",
+      "revId": "3dc3d47978ef567966cb21a7b6d617fb688e6029",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
