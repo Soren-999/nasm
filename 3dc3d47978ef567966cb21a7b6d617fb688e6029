@@ -33,6 +33,23 @@
       "message": "You\u0027ll want to run roll-dep src/third_party/nasm to pick this up now.",
       "revId": "3dc3d47978ef567966cb21a7b6d617fb688e6029",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4f6fd00_b937370a",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1191095
+      },
+      "writtenOn": "2021-09-17T10:28:17Z",
+      "side": 1,
+      "message": "@daniel.l@hpcnt.com\nDon\u0027t you think it should be mac_deployment_target instead since mac_min_system_version can be greater than mac_deployment_target?",
+      "revId": "3dc3d47978ef567966cb21a7b6d617fb688e6029",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
