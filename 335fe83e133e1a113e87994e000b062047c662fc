@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8fb0135_266f9d17",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1386926
+      },
+      "writtenOn": "2021-09-17T11:23:21Z",
+      "side": 1,
+      "message": "Hello, this CL is the follow-up for \nhttps://chromium-review.googlesource.com/c/chromium/deps/nasm/+/3048213 .\nIt has been reported that nasm may emit the wrong min os on MacOS.\nPlease take a look. Thank you.",
+      "revId": "335fe83e133e1a113e87994e000b062047c662fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
