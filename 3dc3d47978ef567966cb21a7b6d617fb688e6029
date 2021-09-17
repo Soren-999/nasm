@@ -50,6 +50,24 @@
       "message": "@daniel.l@hpcnt.com\nDon\u0027t you think it should be mac_deployment_target instead since mac_min_system_version can be greater than mac_deployment_target?",
       "revId": "3dc3d47978ef567966cb21a7b6d617fb688e6029",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37aefe5d_a1bad14f",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 7
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 1386926
+      },
+      "writtenOn": "2021-09-17T11:19:18Z",
+      "side": 1,
+      "message": "You are right. I’ve filed another CL for this.\n\nhttps://chromium-review.googlesource.com/c/chromium/deps/nasm/+/3168294",
+      "parentUuid": "a4f6fd00_b937370a",
+      "revId": "3dc3d47978ef567966cb21a7b6d617fb688e6029",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
