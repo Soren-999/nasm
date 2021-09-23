@@ -50,6 +50,23 @@
       "message": "lgtm\n\nmac_min_system_version and mac_deployment_target are usually the same. It\u0027s only when we want to bump the minimum version but aren\u0027t done yet fixing all the deprecation warnings that clang emits when bumping mac_deployment_target that we bump mac_min_system_version but not yet mac_deployment_target. In that setup, we put the new min version in the Info.plist file, so macOS won\u0027t already run it on older macOS versions -- but LC_BUILD_VERSION in all the .o files produced by clang will still have the newer version.\n\nnasm likely doesn\u0027t have the deprecation warning problem, but making .o files emitted by nasm consistent with the ones emitted by clang makes sense to me.",
       "revId": "335fe83e133e1a113e87994e000b062047c662fc",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e0875b0_8ffe030e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2021-09-23T14:26:29Z",
+      "side": 1,
+      "message": "(Submitting manually since I don\u0027t think we have a CQ attached to this random DEPS repo.)",
+      "revId": "335fe83e133e1a113e87994e000b062047c662fc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
