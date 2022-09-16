@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "624c7fcb_967b3598",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1116524
+      },
+      "writtenOn": "2022-09-16T22:04:59Z",
+      "side": 1,
+      "message": "PTAL\nI ran `git cl presubmit --all --force --upload` locally and nothing complained. Then again, this presubmit is pretty siple.",
+      "revId": "7c4113ba3c2e3983ae7af02a97c98e496a914150",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
