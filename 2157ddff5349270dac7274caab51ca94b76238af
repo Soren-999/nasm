@@ -16,6 +16,24 @@
       "message": "This broke msan builds of nasm, see crbug.com/1376095 (not sure if other sanitizers are affected too)",
       "revId": "2157ddff5349270dac7274caab51ca94b76238af",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "057d6a84_7cc7b274",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2022-10-18T18:37:23Z",
+      "side": 1,
+      "message": "Yeah, that indeed looks like the culprit. Probably no_default_deps should only be included in the same cases as configs_to_delete in line 12.",
+      "parentUuid": "79667807_9e583584",
+      "revId": "2157ddff5349270dac7274caab51ca94b76238af",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
