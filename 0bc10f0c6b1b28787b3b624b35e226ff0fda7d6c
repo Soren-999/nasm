@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b27cc2a_c638f53f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-10-21T16:11:15Z",
+      "side": 1,
+      "message": "lgtm % naming change",
+      "revId": "0bc10f0c6b1b28787b3b624b35e226ff0fda7d6c",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b277b815_6ef4631b",
