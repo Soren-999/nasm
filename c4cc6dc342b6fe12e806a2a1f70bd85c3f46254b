@@ -16,6 +16,57 @@
       "message": "dalecurtis: please have a look? :)",
       "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a7141c9_fea3321c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-11-02T19:35:15Z",
+      "side": 1,
+      "message": "lgtm % nits",
+      "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6ce56a7_ca2f1cd0",
+        "filename": "generate_nasm_configs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-11-02T19:35:15Z",
+      "side": 1,
+      "message": "Did git cl format --python do this? I thought we were on two spaces these days.",
+      "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "987e03ca_c6b45f83",
+        "filename": "generate_nasm_configs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2022-11-02T19:35:15Z",
+      "side": 1,
+      "message": "I\u0027d add a comment indicating this is controlled by Chromium build process like we do elsewhere.",
+      "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
