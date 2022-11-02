@@ -52,6 +52,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5f56383_5857f6f7",
+        "filename": "generate_nasm_configs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2022-11-02T19:56:36Z",
+      "side": 1,
+      "message": "`git cl format --python` seems to do 4-space, not 2-space. That said, I did forget to run it and when I ran it it re-styled the rest of the file too :) so, I\u0027m considering that resolved.",
+      "parentUuid": "e6ce56a7_ca2f1cd0",
+      "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "987e03ca_c6b45f83",
@@ -65,6 +83,24 @@
       "writtenOn": "2022-11-02T19:35:15Z",
       "side": 1,
       "message": "I\u0027d add a comment indicating this is controlled by Chromium build process like we do elsewhere.",
+      "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74cc36c9_2b3897af",
+        "filename": "generate_nasm_configs.py",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1000022
+      },
+      "writtenOn": "2022-11-02T19:56:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "987e03ca_c6b45f83",
       "revId": "c4cc6dc342b6fe12e806a2a1f70bd85c3f46254b",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
