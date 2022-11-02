@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
 #
 # Copyright 2018 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
@@ -43,24 +43,24 @@ def ParseFileLists(path):
 
 def PrintFileList(out, name, files):
   if len(files) == 0:
-    print >>out, "%s = []" % (name,)
+    print("%s = []" % (name,), file=out)
   elif len(files) == 1:
-    print >>out, "%s = [ \"%s\" ]" % (name, files[0])
+    print("%s = [ \"%s\" ]" % (name, files[0]), file=out)
   else:
-    print >>out, "%s = [" % (name,)
+    print("%s = [" % (name,), file=out)
     for f in files:
-      print >>out, "  \"%s\"," % (f,)
-    print >>out, "]"
+      print("  \"%s\"," % (f,), file=out)
+    print("]", file=out)
 
 def main():
   file_lists = ParseFileLists("Makefile.in")
   with open("nasm_sources.gni", "w") as out:
-    print >>out, """# Copyright (c) 2018 The Chromium Authors. All rights reserved.
+    print("""# Copyright (c) 2018 The Chromium Authors. All rights reserved.
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
 # This file is created by generate_nasm_sources.py. Do not edit manually.
-"""
+""", file=out)
     # Results in duplicated symbols in nasm.c
     file_lists['LIBOBJ'].remove('nasmlib/errfile.c')
 
