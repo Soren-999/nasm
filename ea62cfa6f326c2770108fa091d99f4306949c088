@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8ae02cf_31ce63bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000023
+      },
+      "writtenOn": "2023-01-24T20:00:51Z",
+      "side": 1,
+      "message": "This is CL 1. CL 2 makes changes, and CL 3 will update the patches file.",
+      "revId": "ea62cfa6f326c2770108fa091d99f4306949c088",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
