@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3c6b760a_9a03f76e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2023-01-24T22:49:19Z",
+      "side": 1,
+      "message": "I assume you\u0027ll run find patches after this lands?",
+      "revId": "bc848980247d61c9fd60ff9560f718ca01d45ea2",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
