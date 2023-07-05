@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79c83608_c43a72fb",
+        "filename": "README.chromium",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2023-07-05T13:35:23Z",
+      "side": 1,
+      "message": "This should be \"no\". NASM is not shipped and is only used as a build tool.",
+      "revId": "afa6862a3d610c29150e1e6a9dc695e5a5fa68a9",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
