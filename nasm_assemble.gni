@@ -112,6 +112,10 @@ template("nasm_assemble") {
                              "inputs",
                              "deps",
                            ])
+    if (!defined(invoker.inputs)) {
+      inputs = []
+    }
+    inputs += [ "$root_out_dir/nasm" ]
 
     # Flags.
     args = _nasm_flags
