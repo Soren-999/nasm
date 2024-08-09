@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed8b1af9_f7ccbdd4",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2024-08-09T16:28:07Z",
+      "side": 1,
+      "message": "Optional: This works, but it was a little confusing to me how we forwarded `inputs` from `invoker` in `forward_variables_from`, but then we check `invoker.inputs` again in case `inputs` wasn\u0027t defined.\n\nWhat if we instead wrote....\n\n```\n    forward_variables_from(invoker,\n                           [\n                             \"sources\",\n                             \"deps\",\n                           ])\n\n    inputs \u003d [ \"$root_out_dir/nasm\" ]\n    if (defined(invoker.inputs)) {\n      inputs +\u003d invoker.inputs\n    }\n```\n\nThat seems maybe a little clearer to me.",
+      "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
