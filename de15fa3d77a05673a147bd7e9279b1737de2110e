@@ -16,6 +16,24 @@
       "message": "Optional: This works, but it was a little confusing to me how we forwarded `inputs` from `invoker` in `forward_variables_from`, but then we check `invoker.inputs` again in case `inputs` wasn\u0027t defined.\n\nWhat if we instead wrote....\n\n```\n    forward_variables_from(invoker,\n                           [\n                             \"sources\",\n                             \"deps\",\n                           ])\n\n    inputs \u003d [ \"$root_out_dir/nasm\" ]\n    if (defined(invoker.inputs)) {\n      inputs +\u003d invoker.inputs\n    }\n```\n\nThat seems maybe a little clearer to me.",
       "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2b42a02_2dc591d9",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2024-08-09T16:29:42Z",
+      "side": 1,
+      "message": "Actually, taking a step back, is this change correct? Isn\u0027t the nasm binary is already passed in by way of `tool \u003d \"//third_party/nasm\"`?\n\nThe documentation says that you don\u0027t need to put the binary in `inputs` because that\u0027s already handled for you:\n\n```\n#   inputs (optional)\n#       Files the binary takes as input. The step will be re-run whenever any\n#       of these change. If inputs is empty, the step will run only when the\n#       binary itself changes.\n```\n\nhttps://chromium.googlesource.com/chromium/src/+/refs/heads/main/build/compiled_action.gni\n\nShouldn\u0027t siso automatically pick that up?",
+      "parentUuid": "ed8b1af9_f7ccbdd4",
+      "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
