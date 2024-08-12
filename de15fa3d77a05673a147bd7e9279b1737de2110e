@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9dae9628_72f2b81a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2024-08-12T18:02:58Z",
+      "side": 1,
+      "message": "Defer to David, what he says sgtm",
+      "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ed8b1af9_f7ccbdd4",
