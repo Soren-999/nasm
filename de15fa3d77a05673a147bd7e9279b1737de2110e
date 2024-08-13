@@ -51,6 +51,24 @@
       "parentUuid": "ed8b1af9_f7ccbdd4",
       "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "74883fc5_915b9f9c",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 4
+      },
+      "lineNbr": 115,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2024-08-13T05:16:09Z",
+      "side": 1,
+      "message": "Oh, thanks. It seems that we can fix compiled_action.gni to do that like https://crrev.com/c/5782596.",
+      "parentUuid": "c2b42a02_2dc591d9",
+      "revId": "de15fa3d77a05673a147bd7e9279b1737de2110e",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
