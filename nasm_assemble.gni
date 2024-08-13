@@ -109,9 +109,12 @@ template("nasm_assemble") {
     forward_variables_from(invoker,
                            [
                              "sources",
-                             "inputs",
                              "deps",
                            ])
+    inputs = [ "$root_out_dir/nasm" ]
+    if (defined(invoker.inputs)) {
+      inputs += invoker.inputs
+    }
 
     # Flags.
     args = _nasm_flags
