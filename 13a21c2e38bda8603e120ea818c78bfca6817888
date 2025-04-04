@@ -33,6 +33,24 @@
       "message": "This repo used to grant direct push+pushMerge, but jsca@google.com removed it in  https://chromium.googlesource.com/chromium/deps/nasm/+/d17d7abc01f25c65127e6bdb1304cc727edba438%5E%21/#F0\n\nDale is asking for those same permissions again to update nasm (following https://crsrc.org/c/third_party/nasm/README.chromium). Joey, can we grant them those push+pushMerge again or do those merge commits have to get reviewed?",
       "revId": "13a21c2e38bda8603e120ea818c78bfca6817888",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d85b991_d4e03c71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-04-04T20:58:03Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "ea0b9379_9764e610",
+      "revId": "13a21c2e38bda8603e120ea818c78bfca6817888",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
