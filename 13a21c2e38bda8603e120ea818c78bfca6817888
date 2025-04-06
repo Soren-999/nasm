@@ -51,6 +51,24 @@
       "parentUuid": "ea0b9379_9764e610",
       "revId": "13a21c2e38bda8603e120ea818c78bfca6817888",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70703354_909a44ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1272455
+      },
+      "writtenOn": "2025-04-06T21:34:12Z",
+      "side": 1,
+      "message": "Hi, direct push bypassing code review is not allowed and we\u0027re progressively locking down that ability.\n\nThe linked bug is not visible to me. If this is urgent then we can temporarily reinstate this permission (and I\u0027ve added CR+1 to unblock you), but after this you\u0027ll need to move to a workflow that doesn\u0027t require direct push.",
+      "parentUuid": "fe0a8697_555e1172",
+      "revId": "13a21c2e38bda8603e120ea818c78bfca6817888",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
