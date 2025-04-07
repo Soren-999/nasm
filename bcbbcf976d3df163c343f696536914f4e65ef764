@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "0871657f_5b25e768",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1000768
+      },
+      "writtenOn": "2025-04-07T16:53:25Z",
+      "side": 1,
+      "message": "Google security reports by default restrict things to CC.  i expanded it to Googlers since the security reports are all public already.",
+      "parentUuid": "0f3259ae_72c5bc0a",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 14
+      },
+      "revId": "bcbbcf976d3df163c343f696536914f4e65ef764",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "4fb4e52e_417bb272",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
