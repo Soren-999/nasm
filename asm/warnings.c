@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (767a16 Add Buganizer component ID to DIR_METADATA)
 #include "error.h"
 
 const char * const warning_name[36] = {
@@ -159,3 +160,7 @@ const uint8_t warning_default[35] = {
 };
 
 uint8_t warning_state[35];	/* Current state */
+||||||| BASE
+=======
+#include "warnings_c.h"
+>>>>>>> BRANCH (888d9a configure.ac: enable some -Werror= warnings not included in )
