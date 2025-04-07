@@ -26,6 +26,7 @@
 *.srec
 *.si
 *.swp
+*.time
 *.win32
 *.win64
 *.xml
@@ -41,6 +42,28 @@ tags
 TAGS
 /*.1
 /Makefile
+<<<<<<< HEAD   (767a16 Add Buganizer component ID to DIR_METADATA)
+||||||| BASE
+/asm/directbl.c
+/asm/directbl.h
+/asm/directiv.h
+/asm/pptok.c
+/asm/pptok.h
+/asm/pptok.ph
+/asm/tokens.h
+/asm/tokhash.c
+/asm/warnings.c
+=======
+/asm/directbl.c
+/asm/directbl.h
+/asm/directiv.h
+/asm/pptok.c
+/asm/pptok.h
+/asm/pptok.ph
+/asm/tokens.h
+/asm/tokhash.c
+/asm/warnings_c.h
+>>>>>>> BRANCH (888d9a configure.ac: enable some -Werror= warnings not included in )
 /config/config.h.in
 /config.log
 /config.status
@@ -57,27 +80,28 @@ TAGS
 /doc/Makefile
 /doc/html
 /doc/info
-/doc/inslist.src
+/doc/insns.src
 /doc/version.src
 /doc/warnings.src
+/doc/perlbreq.src
 /doc/fontpath
 /doc/Fontmap
+<<<<<<< HEAD   (767a16 Add Buganizer component ID to DIR_METADATA)
+||||||| BASE
+/include/warnings.h
+/macros/macros.c
+=======
+/include/warnings.h
+/macros/macros.c
+/misc/nasmtok.el
+>>>>>>> BRANCH (888d9a configure.ac: enable some -Werror= warnings not included in )
 /misc/omfdump
 /nasm
 /ndisasm
 /nasm.spec
 /nsis/arch.nsh
 /nsis/version.nsh
-/rdoff/Makefile
-/rdoff/ldrdf
-/rdoff/rdf2bin
-/rdoff/rdf2com
-/rdoff/rdf2ihx
-/rdoff/rdf2ith
-/rdoff/rdf2srec
-/rdoff/rdfdump
-/rdoff/rdflib
-/rdoff/rdx
+/rdoff
 /test/golden
 /test/perf/*.asm
 /test/testresults
@@ -89,3 +113,4 @@ TAGS
 /autoconf/compile
 /autoconf/config.*
 /autoconf/install-sh
+/autoconf/clean.sh
