@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b584d0af_f3818141",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2025-04-21T16:24:46Z",
+      "side": 1,
+      "message": "I thought we didn\u0027t want nasm to be compiled with sanitizer flags since it can greatly slow down the builders? Does this mean it\u0027s ending up compiled with ubsan/asan/etc today?",
+      "revId": "eb0c5f896f849951f46522dbca8b4b253361d801",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
