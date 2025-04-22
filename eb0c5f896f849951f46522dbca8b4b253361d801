@@ -16,6 +16,24 @@
       "message": "I thought we didn\u0027t want nasm to be compiled with sanitizer flags since it can greatly slow down the builders? Does this mean it\u0027s ending up compiled with ubsan/asan/etc today?",
       "revId": "eb0c5f896f849951f46522dbca8b4b253361d801",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e20a132_ef0b1d59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-04-22T04:18:59Z",
+      "side": 1,
+      "message": "Ah, indeed nasm removes the configs for sanitizer flags.\nhttps://source.chromium.org/chromium/chromium/src/+/main:third_party/nasm/BUILD.gn;l\u003d12-18;drc\u003dc06a44e63dd1f691a1c1a8a732497e6dd9d9614a\n\nThe issue is the executable still depends on `clang_rt.asan_dynamic-x86_64.dll`. \n\n```\nPS C:\\src\\chromium\\src\\out\\win-libfuzzer-asan-rel\u003e \u0026 \u0027C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\dumpbin.exe\u0027 /dependents .\\nasm.exe\nMicrosoft (R) COFF/PE Dumper Version 14.43.34810.0e\nCopyright (C) Microsoft Corporation.  All rights reserved.\n\nDump of file .\\nasm.exe\n\nFile Type: EXECUTABLE IMAGE\n\n  Image has the following dependencies:\n\n    clang_rt.asan_dynamic-x86_64.dll\n    KERNEL32.dll\n```\n\nI confirmed that removing the following libs from the link command fixes the error.\n\n```\n../../third_party/llvm-build/Release+Asserts/lib/clang/21/lib/windows/clang_rt.asan_dynamic-x86_64.lib ../../third_party/llvm-build/Release+Asserts/lib/clang/21/lib/windows/clang_rt.asan_static_runtime_thunk-x86_64.lib\n```\n\nWill try to fix the deps.",
+      "parentUuid": "b584d0af_f3818141",
+      "revId": "eb0c5f896f849951f46522dbca8b4b253361d801",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
