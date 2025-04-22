@@ -34,6 +34,24 @@
       "parentUuid": "b584d0af_f3818141",
       "revId": "eb0c5f896f849951f46522dbca8b4b253361d801",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f185fc41_0ebecc22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-04-22T10:35:15Z",
+      "side": 1,
+      "message": "It turned out that the libs come from `//build/win:default_exe_manifest`. I made https://crrev.com/c/6475056.",
+      "parentUuid": "6e20a132_ef0b1d59",
+      "revId": "eb0c5f896f849951f46522dbca8b4b253361d801",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
