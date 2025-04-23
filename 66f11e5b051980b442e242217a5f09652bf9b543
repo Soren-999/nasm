@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "480852a6_486cc10e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-04-23T01:35:50Z",
+      "side": 1,
+      "message": "Ah, thanks.",
+      "parentUuid": "cc01a199_d3c8bffc",
+      "range": {
+        "startLine": 18,
+        "startChar": 0,
+        "endLine": 18,
+        "endChar": 10
+      },
+      "revId": "66f11e5b051980b442e242217a5f09652bf9b543",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "aa78b47f_b38aed06",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -37,6 +61,24 @@
       "writtenOn": "2025-04-22T16:06:12Z",
       "side": 1,
       "message": "Thanks for debugging this! I don\u0027t recall why I added that line, it likely was a copy paste from the `yasm` target of the same name though.",
+      "revId": "66f11e5b051980b442e242217a5f09652bf9b543",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84ceb54b_582bcc66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-04-23T01:35:50Z",
+      "side": 1,
+      "message": "Yeah, it seems there are some places that use `default_exe_manifest` unnecessarily.",
+      "parentUuid": "aa78b47f_b38aed06",
       "revId": "66f11e5b051980b442e242217a5f09652bf9b543",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
