@@ -18,6 +18,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7df1699a_3fbd4d68",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-11-19T07:57:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1d3994b_476acac3",
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "447fca73_8e6235fa",
@@ -35,6 +53,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b587adc_b806f377",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-11-19T07:57:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "447fca73_8e6235fa",
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aedf4af6_b0f1b88d",
@@ -48,6 +84,30 @@
       "writtenOn": "2025-11-19T07:46:51Z",
       "side": 1,
       "message": "Use `+\u003d` here.",
+      "range": {
+        "startLine": 122,
+        "startChar": 11,
+        "endLine": 122,
+        "endChar": 12
+      },
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "db96cda6_6ebf9f74",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1366072
+      },
+      "writtenOn": "2025-11-19T07:57:16Z",
+      "side": 1,
+      "message": "Oops...Thanks",
+      "parentUuid": "aedf4af6_b0f1b88d",
       "range": {
         "startLine": 122,
         "startChar": 11,
