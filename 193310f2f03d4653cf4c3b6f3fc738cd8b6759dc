@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1d3994b_476acac3",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-11-19T07:46:51Z",
+      "side": 1,
+      "message": "Better to import before conditional import?",
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "447fca73_8e6235fa",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-11-19T07:46:51Z",
+      "side": 1,
+      "message": "This line is not necessary?",
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aedf4af6_b0f1b88d",
+        "filename": "nasm_assemble.gni",
+        "patchSetId": 6
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 1161379
+      },
+      "writtenOn": "2025-11-19T07:46:51Z",
+      "side": 1,
+      "message": "Use `+\u003d` here.",
+      "range": {
+        "startLine": 122,
+        "startChar": 11,
+        "endLine": 122,
+        "endChar": 12
+      },
+      "revId": "193310f2f03d4653cf4c3b6f3fc738cd8b6759dc",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
