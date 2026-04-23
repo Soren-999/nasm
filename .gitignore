@@ -1,13 +1,15 @@
 *.a
+*.aout
+*.aoutb
 *.bin
 *.coff
+*.com
 *.dbg
 *.dep
 *.exe
-*.com
-*.lib
 *.i
 *.ith
+*.lib
 *.lst
 *.map
 *.mo32
@@ -23,12 +25,13 @@
 *.rdf
 *.rej
 *.s
-*.srec
 *.si
+*.srec
 *.swp
 *.time
 *.win32
 *.win64
+*.xda
 *.xml
 .*swo
 *~
@@ -62,19 +65,41 @@ TAGS
 /doc/version.src
 /doc/warnings.src
 /doc/perlbreq.src
+/doc/pptok.src
 /doc/fontpath
 /doc/Fontmap
+<<<<<<< HEAD   (45252858722aad12e545819b2d0f370eb865431b README.chromium: add Update Mechanism)
 /misc/nasmtok.el
+||||||| BASE   (888d9ab55012d25059da81fed6575ef3a004726f configure.ac: enable some -Werror= warnings not included in )
+/include/warnings.h
+/macros/macros.c
+/misc/nasmtok.el
+=======
+/editors/nasmtok.el
+/editors/nasmtok.json
+/include/warnings.h
+/macros/macros.c
+>>>>>>> BRANCH (e9fac2faa62647bb50f1a61c26212c63c87090ae NASM 3.01)
 /misc/omfdump
+/misc/Makefile
 /nasm
 /ndisasm
 /nasm.spec
 /nsis/arch.nsh
 /nsis/version.nsh
 /rdoff
+/test/Makefile
 /test/golden
 /test/perf/*.asm
 /test/testresults
+<<<<<<< HEAD   (45252858722aad12e545819b2d0f370eb865431b README.chromium: add Update Mechanism)
+||||||| BASE   (888d9ab55012d25059da81fed6575ef3a004726f configure.ac: enable some -Werror= warnings not included in )
+/version.h
+=======
+/test/ffmpegtest
+/test/x264test
+/version.h
+>>>>>>> BRANCH (e9fac2faa62647bb50f1a61c26212c63c87090ae NASM 3.01)
 /version.mac
 /version.mak
 /version.sed
