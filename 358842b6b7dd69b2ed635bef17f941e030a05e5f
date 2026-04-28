@@ -34,6 +34,24 @@
       "parentUuid": "f3a9f53a_34301972",
       "revId": "358842b6b7dd69b2ed635bef17f941e030a05e5f",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "acde39f9_b2cdbdd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-04-28T20:56:42Z",
+      "side": 1,
+      "message": "Ah. Makes sense. I suppose if someone ever gets antsy, we could make a `//third_party/zlib:zlib_nasm` target that reflects the fuzzerless config but... meh.",
+      "parentUuid": "266e328f_c28700f3",
+      "revId": "358842b6b7dd69b2ed635bef17f941e030a05e5f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
