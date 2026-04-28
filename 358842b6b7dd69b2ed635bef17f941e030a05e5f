@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3a9f53a_34301972",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-04-28T20:52:39Z",
+      "side": 1,
+      "message": "What\u0027s the fuzzer issue? (Mostly curious. If we have to use the bundled one, it\u0027s not like this is a particularly sensitive target. Just different from how we usually wire things up.)",
+      "revId": "358842b6b7dd69b2ed635bef17f941e030a05e5f",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
