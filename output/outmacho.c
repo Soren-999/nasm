@@ -2513,7 +2513,7 @@ static const struct dfmt * const macho64_df_arr[2] =
 bool macho_set_min_os(const char *str) {
     nasm_assert(str != NULL);
 
-    const char *platform_ver = nasm_strdup(str);
+    char *platform_ver = nasm_strdup(str);
     const char *environment = "";
     char *sep = strchr(platform_ver, '-');
     if (sep != NULL) {
