@@ -52,6 +52,24 @@
       "parentUuid": "51f0a157_94bf0202",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df3f7a6d_53c50710",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-05-20T19:14:24Z",
+      "side": 1,
+      "message": "We might be able to just remove this patch actually. Looks like there\u0027s a pragma for specifying this upstream.\nhttps://www.nasm.us/doc/nasm09.html#section-9.9.6",
+      "parentUuid": "144db748_e3d853e8",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
