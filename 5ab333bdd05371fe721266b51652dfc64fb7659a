@@ -16,6 +16,24 @@
       "message": "I don\u0027t see this one upstream like the other one was, is this a cherry-pick?",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51f0a157_94bf0202",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474527
+      },
+      "writtenOn": "2026-05-20T13:20:24Z",
+      "side": 1,
+      "message": "No it is not a cherry-pick and also it cannot be upstreamed because the  macho_set_min_os() function never existed upstream, it seems to be a downstream-only addition.\n\nCan you please help me with CQ because I do not have CQ rights for the nasm component. Many thanks!",
+      "parentUuid": "ae332dd3_f4985908",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
