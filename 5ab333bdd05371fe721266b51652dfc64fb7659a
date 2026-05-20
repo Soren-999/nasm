@@ -34,6 +34,24 @@
       "parentUuid": "ae332dd3_f4985908",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "144db748_e3d853e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001250
+      },
+      "writtenOn": "2026-05-20T17:33:59Z",
+      "side": 1,
+      "message": "Ah, sorry, in the recent roll much of our patch was replaced with upstream code, so I assumed the whole thing was gone now.",
+      "parentUuid": "51f0a157_94bf0202",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
