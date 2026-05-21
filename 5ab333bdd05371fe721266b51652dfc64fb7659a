@@ -106,6 +106,24 @@
       "parentUuid": "019f009b_b5829760",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab4ac6af_1e08ab77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474527
+      },
+      "writtenOn": "2026-05-21T15:35:59Z",
+      "side": 1,
+      "message": "Right, the original downstream commit bundled two separate things together, good catch.\n\nI think it\u0027s safe to land this cleanup to fix glibc\u0027s strstr / strchr breakage, then the `__LLVM,__asm` part can be cleaned up separately.\n\nThough TBH I\u0027d remove that as well, because grepping the sources, the only -fembed-bitcode is clang_embed_bitcode for MLGO corpus on clang C/Cpp (default off, in build/config/clang/clang.gni), which is unrelated to the Apple embed-bitcode which is also deprecated as you said.\n\nI leave it up to you to decide how to proceed, my only desire is to fix the glibc 2.43 build on ChromeOS. 😊",
+      "parentUuid": "093c46ea_9d5f3d20",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
