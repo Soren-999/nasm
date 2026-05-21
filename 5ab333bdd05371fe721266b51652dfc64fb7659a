@@ -70,6 +70,24 @@
       "parentUuid": "144db748_e3d853e8",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "019f009b_b5829760",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474527
+      },
+      "writtenOn": "2026-05-21T14:15:40Z",
+      "side": 1,
+      "message": "Ah, I just noticed you beat me to it @davidben@chromium.org. I independently confirmed your fix works and only noticed your change after I got a merge conflict. 😊\n\nI updated this commit to do the rest of the cleanup.",
+      "parentUuid": "df3f7a6d_53c50710",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
