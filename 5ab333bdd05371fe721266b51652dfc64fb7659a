@@ -124,6 +124,24 @@
       "parentUuid": "093c46ea_9d5f3d20",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "210540df_c75f0205",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-05-21T16:35:08Z",
+      "side": 1,
+      "message": "\u003e Though TBH I\u0027d remove that as well, because grepping the sources, the only -fembed-bitcode is clang_embed_bitcode for MLGO corpus on clang C/Cpp (default off, in build/config/clang/clang.gni), which is unrelated to the Apple embed-bitcode which is also deprecated as you said.\n\nAgreed. I\u0027m told the `__LLVM,__asm` thing can indeed go away. But doing that separate also makes sense.",
+      "parentUuid": "ab4ac6af_1e08ab77",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
