@@ -88,6 +88,24 @@
       "parentUuid": "df3f7a6d_53c50710",
       "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "093c46ea_9d5f3d20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-05-21T14:28:38Z",
+      "side": 1,
+      "message": "Ah sorry, I should have mentioned that this nerd-sniped me. My bad. In doing that, I noticed that patch isn\u0027t 100% dead. It still adds a `__LLVM,__asm` section as a `-fembed-bitcode` marker. But I\u0027m not sure if it\u0027s needed since bitcode is deprecated anyway. I\u0027ve asked our LLVM folks for advice on whether it\u0027s worth trying to upstream that.\n\nAm awaiting a CQ run on https://crrev.com/c/7868035 to confirm that the build change worked.",
+      "parentUuid": "019f009b_b5829760",
+      "revId": "5ab333bdd05371fe721266b51652dfc64fb7659a",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
