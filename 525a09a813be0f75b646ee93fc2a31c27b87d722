@@ -33,6 +33,23 @@
       "message": "adrian notes that there\u0027s no CQ or anything here, so pressing submit on his behalf",
       "revId": "525a09a813be0f75b646ee93fc2a31c27b87d722",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a2ce878_3fa386c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001604
+      },
+      "writtenOn": "2026-05-22T18:29:29Z",
+      "side": 1,
+      "message": "Thanks! Want to do the honors in rolling NASM forward and confirming all this worked? (The GN change has already rolled in, so that shouldn\u0027t break anything.)",
+      "revId": "525a09a813be0f75b646ee93fc2a31c27b87d722",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
