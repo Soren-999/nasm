@@ -50,6 +50,24 @@
       "message": "Thanks! Want to do the honors in rolling NASM forward and confirming all this worked? (The GN change has already rolled in, so that shouldn\u0027t break anything.)",
       "revId": "525a09a813be0f75b646ee93fc2a31c27b87d722",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e8512e9_42a94739",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1474527
+      },
+      "writtenOn": "2026-05-22T19:26:28Z",
+      "side": 1,
+      "message": "Yes, I will post roll CLs on Monday (I\u0027m in Europe timezone) for both nasm and third-party/utf because both required fixing for glibc 2.43.\n\nMany thanks for all your help!",
+      "parentUuid": "3a2ce878_3fa386c3",
+      "revId": "525a09a813be0f75b646ee93fc2a31c27b87d722",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ],
   "submitRequirementResults": [
